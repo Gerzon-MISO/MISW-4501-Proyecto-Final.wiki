@@ -5,4 +5,6 @@
 - [Visual Story Map](Visual-Story-Map)
 - [Acta de constitución](Acta-Constitucion)
 #### [Seguimiento y Control](Seguimiento-y-Control)
+- [Tablero del equipo](Tablero-equipo)
+- [Backlog](Backlog)
 
