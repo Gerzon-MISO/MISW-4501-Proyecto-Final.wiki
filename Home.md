@@ -12,3 +12,8 @@
 | Larios Torres | Daniel Alberto | d.larios@uniandes.edu.co | [@Daniel](https://github.com/dlariosuniandes) | Desarrollador |
 | Nieto Zárate | Juan Carlos | jc.nieto@uniandes.edu.co | [@Juan](https://github.com/jc-nieto) | Desarrollador |
 | Bautista González | Gerzon Guillermo | g.bautistag@uniandes.edu.co | [@Gerzon](https://github.com/Gerzon-MISO) | Desarrollador |
+
+
+## Tablero del equipo
+
+Enlace al [Tablero Kanban del equipo](https://github.com/users/Gerzon-MISO/projects/2)
