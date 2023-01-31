@@ -1,0 +1,1 @@
+Enlace al [Tablero Kanban del equipo](https://github.com/users/Gerzon-MISO/projects/2)
